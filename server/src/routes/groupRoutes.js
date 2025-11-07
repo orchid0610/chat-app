@@ -1,5 +1,5 @@
 import express from "express";
-import { authMiddleware } from "../middleware/authMiddleware.js";
+import { verifyToken } from "../middleware/authMiddleware.js";
 import {
   createGroup,
   addMember,
@@ -9,7 +9,7 @@ import {
 
 const router = express.Router();
 
-router.use(authMiddleware);
+router.use(verifyToken);
 
 router.post("/", createGroup);          
 router.post("/add", addMember);         

@@ -1,22 +1,41 @@
 {
   "name": "client",
-  "private": true,
   "version": "0.0.0",
+  "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
     "build": "vite build",
+    "dev": "vite",
     "lint": "eslint .",
     "preview": "vite preview"
   },
   "dependencies": {
-    "axios": "^1.13.2",
+    "@tailwindcss/postcss": "^4.1.17",
+    "axios": "latest",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "jiti": "latest",
+    "less": "latest",
+    "lightningcss": "latest",
+    "lucide-react": "^0.454.0",
+    "next": "16.0.1",
     "react": "^19.1.1",
-    "react-dom": "^19.1.1",
-    "socket.io-client": "^4.8.1"
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "sass": "latest",
+    "sass-embedded": "latest",
+    "socket.io-client": "latest",
+    "stylus": "latest",
+    "sugarss": "latest",
+    "tailwind-merge": "^2.5.5",
+    "tailwindcss-animate": "^1.0.7",
+    "terser": "latest",
+    "tsx": "latest",
+    "yaml": "latest"
   },
   "devDependencies": {
     "@eslint/js": "^9.36.0",
+    "@types/node": "^22",
     "@types/react": "^19.1.16",
     "@types/react-dom": "^19.1.9",
     "@vitejs/plugin-react": "^5.0.4",
@@ -24,6 +43,11 @@
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.22",
     "globals": "^16.4.0",
+    "patch-package": "^8.0.1",
+    "postcss": "^8.5",
+    "postinstall-postinstall": "^2.1.0",
+    "tailwindcss": "4.1.17",
+    "typescript": "^5",
     "vite": "^7.1.7"
   }
 }

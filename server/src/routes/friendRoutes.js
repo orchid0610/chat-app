@@ -1,5 +1,5 @@
 import express from "express";
-import { authMiddleware } from "../middleware/authMiddleware.js";
+import { verifyToken } from "../middleware/authMiddleware.js";
 import {
   sendFriendRequest,
   acceptFriendRequest,
@@ -9,7 +9,7 @@ import {
 
 const router = express.Router();
 
-router.use(authMiddleware);
+router.use(verifyToken);
 
 router.post("/request", sendFriendRequest);
 router.post("/accept", acceptFriendRequest);
